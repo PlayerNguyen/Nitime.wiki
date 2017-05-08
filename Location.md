@@ -1,5 +1,5 @@
 # Location
-Location is a location on screen while notification display.They location is
+Location is a location on screen while notification display. They location all of locations
 
 * TOP_LEFT     
 * TOP_CENTER   
