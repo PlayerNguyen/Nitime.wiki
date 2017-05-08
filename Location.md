@@ -12,5 +12,6 @@ Location is a location on screen while notification display. They location all o
 * BOTTOM_RIGHT   IN a bottom right of screen
 
 To get that, use Position.value.
+
 Example:
 To get the bottom right at screen, I'm using `Position.BOTTOM_RIGHT`
